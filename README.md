@@ -1,29 +1,32 @@
-# Python-Tkinter-Notepad
+# Tkinter Notepad
 
-📌 Overview:
+A simple text editor built with Python's Tkinter library, replicating core Notepad functionality with a clean menu-driven interface.
 
-This project is a simple Notepad application built using Python and its standard Tkinter library. The aim of the project is to replicate the basic functionality of a traditional notepad, providing users with an easy-to-use text editor that supports creating, editing, and saving text files. With its lightweight design and user-friendly interface, this project demonstrates how Tkinter can be used to build desktop applications in Python.
+## Screenshot
 
-⚙️ Features:
+<img width="798" height="901" alt="Screenshot 2026-06-15 204001" src="https://github.com/user-attachments/assets/f6b6c2dd-963e-4ada-b33a-324bd1766caf" />
 
-1.Create new text documents.
 
-2.Open and edit existing .txt files.
+## Features
 
-3.Save files with custom names and locations.
+- New, Open, and Save file operations
+- Cut, Copy, and Paste support
+- Scrollable text area
+- About dialog under Help menu
 
-4.Cut, Copy, Paste operations.
+## Requirements
 
-5.Simple, clean, and intuitive interface.
+- Python 3.x
+- Tkinter (bundled with standard Python installation)
 
-6.Lightweight and efficient, with no external dependencies.
+## Usage
 
-🛠️ Technologies Used:
+```bash
+git clone https://github.com/AhadAhmad0/Python-GUI-Notepad.git
+cd Python-GUI-Notepad
+python notepad.py
+```
 
-1.Python – Core programming language.
+## Author
 
-2.Tkinter – GUI library for building the application interface.
-
-🎯 Purpose:
-
-This project is designed for beginners and Python enthusiasts who want to explore GUI programming with Tkinter. It can serve as a foundation for developing more advanced text editors by adding features such as syntax highlighting, themes, and plugins.
+**Ahad Ahmad** — [@AhadAhmad0](https://github.com/AhadAhmad0)
